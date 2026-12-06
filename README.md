@@ -18,9 +18,6 @@ Desarrollador Backend / Full Stack en Rosario, Argentina. Hago sistemas web de p
 - **Frontend:** React, Blade, Tailwind CSS
 - **Infra:** Linux, Nginx, Docker, Git, VPS
 
-## Lo que estoy aprendiendo
-
-Docker en producción, CI/CD y seguridad en servidores.
 
 ## Sobre estos repos
 
